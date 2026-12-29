@@ -1,5 +1,5 @@
 ﻿# Ticket Triage Workflow
-
+![Tests](https://github.com/hajirashafaq-hanabi/ticket-triage-workflow/actions/workflows/pytest.yml/badge.svg)
 FastAPI + SQLite + Gemini ticket triage service with a Tailwind dashboard (static/index.html).
 
 ## Run locally
