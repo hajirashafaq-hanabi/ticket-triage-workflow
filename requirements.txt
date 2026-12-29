@@ -1,0 +1,6 @@
+﻿google-genai
+pydantic
+fastapi
+uvicorn
+pytest
+httpx
